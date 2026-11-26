@@ -1,0 +1,9 @@
+node_modules/
+build/
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# Generated store lists (Google Places data shouldn't be redistributed)
+Finished/
